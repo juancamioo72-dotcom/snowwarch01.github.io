@@ -33,24 +33,18 @@
 Nombre: Snowwarch
 
 Especialidades:
-  - 🌐 Desarrollo Web
-  - 🖥️ Administración de Servidores
-  - ⚡ Optimización de Hardware
-  - 🐧 Linux
-  - 🚀 Automatización
-  - 🔐 Seguridad
+  -  Desarrollo Web
+  -  Administración de Servidores
+  -  Optimización de Hardware
+  -  Linux
+  -  Automatización
+  -  Seguridad
 
 Estado:
   Siempre aprendiendo...
 ```
 
 Soy un desarrollador apasionado por la tecnología.
-
-Disfruto construir proyectos rápidos, estables y modernos, buscando siempre la máxima calidad y rendimiento.
-
-Mi filosofía consiste en que un buen software no solamente debe funcionar, sino hacerlo de forma elegante, eficiente y segura.
-
----
 
 # 🚀 Servicios
 
@@ -122,11 +116,11 @@ Mi filosofía consiste en que un buen software no solamente debe funcionar, sino
 
 ---
 
-# 💚 Mi filosofía
+#  Mi filosofía
 
 <div align="center">
 
-## 🌌
+## 
 
 > ### **"Libertad en un mundo de responsabilidades y ataduras."**
 
@@ -135,10 +129,6 @@ Mi filosofía consiste en que un buen software no solamente debe funcionar, sino
 *"Cada línea de código es un paso hacia algo más grande."*
 
 ⚡ Nunca dejes de aprender.
-
-🟢 Nunca dejes de mejorar.
-
-🚀 Nunca dejes de construir.
 
 </div>
 

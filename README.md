@@ -1,68 +1,114 @@
 <div align="center">
 
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Hola, soy <span style="color:#32CD32;">Snowwarch</span>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:000000,40:0a0a0a,70:00ff66,100:000000&text=SNOWWARCH&fontSize=60&fontColor=39FF14&animation=fadeIn&fontAlignY=40&desc=Developer%20•%20SysAdmin%20•%20Performance%20Optimizer&descAlignY=60"/>
 
-### 💻 Full Stack Developer • Server Engineer • Performance Optimizer
+# 👋🏻💚⚡🖥️🚀 Hola, soy <span style="color:#39FF14;">Snowwarch</span> ⚡💻🔥🌐
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=32CD32&center=true&vCenter=true&width=650&lines=Desarrollador+Web;Administrador+de+Servidores;Optimizaci%C3%B3n+de+Hardware;Siempre+aprendiendo+nuevas+tecnolog%C3%ADas" />
+### 🟢 Full Stack Developer • 🖥️ SysAdmin • ⚡ Performance Optimizer
 
----
-
-> *"Cada proyecto merece rendimiento, estabilidad y un diseño que destaque."*
-
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1200&color=39FF14&center=true&vCenter=true&width=900&lines=⚡+Construyendo+soluciones+rápidas+y+escalables...;🖥️+Administrando+servidores+Linux+y+Windows...;🌐+Desarrollando+sitios+web+modernos...;🚀+Optimizando+hardware+al+máximo+rendimiento...;💚+Siempre+aprendiendo+algo+nuevo." />
 
 <br>
 
-# 👨‍💻 Sobre mí
+<img src="https://komarev.com/ghpvc/?username=snowwarch01&label=VISITANTES&color=39ff14&style=for-the-badge"/>
 
-Soy un desarrollador apasionado por la tecnología y la optimización de sistemas.
+<img src="https://img.shields.io/github/followers/snowwarch01?color=39FF14&label=Seguidores&logo=github&style=for-the-badge"/>
 
-Me especializo en construir soluciones rápidas, estables y escalables, combinando desarrollo web, administración de servidores y optimización de hardware para ofrecer proyectos de alta calidad.
-
-Mi objetivo siempre es crear experiencias eficientes, modernas y visualmente atractivas.
+<img src="https://img.shields.io/github/stars/snowwarch01?color=39FF14&label=Stars&logo=github&style=for-the-badge"/>
 
 ---
 
-# 🚀 Lo que hago
+> ## 💚 *"Libertad en un mundo de responsabilidades y ataduras."*
 
-### 🌐 Desarrollo Web
-✔ Sitios web modernos  
-✔ Landing Pages profesionales  
-✔ Dashboards personalizados  
-✔ Interfaces rápidas y responsivas
+### ⚡ *No programo solamente para crear software...*
+### 💻 *Construyo soluciones que funcionan.*
 
----
-
-### 🖥️ Servidores & Hosting
-
-✔ Configuración de VPS y servidores dedicados
-
-✔ Linux / Windows Server
-
-✔ Minecraft Servers
-
-✔ Hosting Web
-
-✔ Seguridad y optimización
-
-✔ Automatización de procesos
+</div>
 
 ---
 
-### ⚡ Optimización de Hardware
+# 🧑‍💻 Sobre mí
 
-✔ Optimización de Windows
+```yaml
+Nombre: Snowwarch
 
-✔ Optimización de Linux
+Especialidades:
+  - 🌐 Desarrollo Web
+  - 🖥️ Administración de Servidores
+  - ⚡ Optimización de Hardware
+  - 🐧 Linux
+  - 🚀 Automatización
+  - 🔐 Seguridad
 
-✔ Gaming Performance
+Estado:
+  Siempre aprendiendo...
+```
 
-✔ Overclock y Tweaks
+Soy un desarrollador apasionado por la tecnología.
 
-✔ Reducción de latencia
+Disfruto construir proyectos rápidos, estables y modernos, buscando siempre la máxima calidad y rendimiento.
 
-✔ Máximo rendimiento del sistema
+Mi filosofía consiste en que un buen software no solamente debe funcionar, sino hacerlo de forma elegante, eficiente y segura.
+
+---
+
+# 🚀 Servicios
+
+## 🌐 Desarrollo Web
+
+✔ Landing Pages
+
+✔ Tiendas Online
+
+✔ Sitios Corporativos
+
+✔ Dashboards
+
+✔ APIs
+
+✔ Automatizaciones
+
+---
+
+## 🖥️ Servidores
+
+✔ Linux
+
+✔ Windows Server
+
+✔ VPS
+
+✔ Servidores Dedicados
+
+✔ Minecraft
+
+✔ Docker
+
+✔ Nginx
+
+✔ Backups
+
+✔ Seguridad
+
+✔ Optimización
+
+---
+
+## ⚡ Optimización
+
+✔ Windows
+
+✔ Linux
+
+✔ Gaming
+
+✔ Baja Latencia
+
+✔ Tweaks
+
+✔ Overclock
+
+✔ Máximo Rendimiento
 
 ---
 
@@ -70,36 +116,51 @@ Mi objetivo siempre es crear experiencias eficientes, modernas y visualmente atr
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,linux,bash,github,git,vscode,mysql,nginx" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,react,python,java,linux,bash,git,github,vscode,mysql,postgres,docker,nginx"/>
 
 </div>
 
 ---
 
-# 📊 Mi filosofía
+# 💚 Mi filosofía
 
-```text
-🟩 Rendimiento
-██████████████████████ 100%
+<div align="center">
 
-🟩 Calidad
-██████████████████████ 100%
+## 🌌
 
-🟩 Optimización
-██████████████████████ 100%
+> ### **"Libertad en un mundo de responsabilidades y ataduras."**
 
-🟩 Aprendizaje
-██████████████████████ 100%
-```
+*"La disciplina construye lo que la motivación comienza."*
+
+*"Cada línea de código es un paso hacia algo más grande."*
+
+⚡ Nunca dejes de aprender.
+
+🟢 Nunca dejes de mejorar.
+
+🚀 Nunca dejes de construir.
+
+</div>
 
 ---
 
-# 🌱 Actualmente
+# 📈 GitHub
 
-- 🚀 Desarrollando proyectos web
-- 🖥️ Configurando servidores
-- ⚡ Investigando nuevas tecnologías
-- 📚 Aprendiendo constantemente
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=snowwarch01&show_icons=true&theme=chartreuse-dark&hide_border=true"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=snowwarch01&layout=compact&theme=chartreuse-dark&hide_border=true"/>
+
+<br>
+
+<img src="https://streak-stats.demolab.com?user=snowwarch01&theme=chartreuse-dark&hide_border=true"/>
+
+<br>
+
+<img src="https://github-profile-trophy.vercel.app/?username=snowwarch01&theme=matrix&no-frame=true&column=7"/>
+
+</div>
 
 ---
 
@@ -107,13 +168,13 @@ Mi objetivo siempre es crear experiencias eficientes, modernas y visualmente atr
 
 <div align="center">
 
-### 💬 Discord
+## 💬 Discord
 
 ```text
 snowwarch01
 ```
 
-### 🌐 GitHub
+## 🌐 GitHub
 
 https://github.com/snowwarch01
 
@@ -125,8 +186,10 @@ https://github.com/snowwarch01
 
 ## 💚 Gracias por visitar mi perfil.
 
-*"El código limpio, el rendimiento y la simplicidad siempre hablan por sí solos."*
+### ⚡ "Siempre hay una forma mejor de hacerlo."
 
-⭐ **No olvides dejar una estrella si alguno de mis proyectos te resulta útil.**
+⭐ Si alguno de mis proyectos te ayuda, considera dejar una estrella.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:000000,50:00ff66,100:000000"/>
 
 </div>
